@@ -1,0 +1,32 @@
+{
+  "name": "odin-battleship",
+  "version": "1.0.0",
+  "description": "Battleship game without UI in JavaScript for the Battleship project in the JavaScript course on the Full Stack JavaScript path of The Odin Project.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "watch": "jest --watchAll",
+    "build": "webpack"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SRPater/odin-battleship.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/SRPater/odin-battleship/issues"
+  },
+  "homepage": "https://github.com/SRPater/odin-battleship#readme",
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.0",
+    "babel-jest": "^30.2.0",
+    "babel-loader": "^10.0.0",
+    "jest": "^30.2.0",
+    "webpack": "^5.105.1",
+    "webpack-cli": "^6.0.1"
+  }
+}
