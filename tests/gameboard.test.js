@@ -1,7 +1,7 @@
 import Gameboard from "../src/gameboard.js";
 import Ship from "../src/ship.js";
 
-describe("Gameboard", () => {
+describe("Gameboard class", () => {
   test("places ship at specific coordinates", () => {
     const board = new Gameboard();
     const ship = new Ship(3);

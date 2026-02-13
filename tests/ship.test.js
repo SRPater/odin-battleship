@@ -28,7 +28,7 @@ describe("Ship class", () => {
     expect(submarine.isSunk()).toBe(true);
   });
 
-  test("isSunk() returns fales when hits are less than length", () => {
+  test("isSunk() returns false when hits are less than length", () => {
     const patrolBoat = new Ship(2);
     patrolBoat.hit();
     expect(patrolBoat.isSunk()).toBe(false);
