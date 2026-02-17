@@ -1,0 +1,67 @@
+:root {
+  --cell-size: 40px;
+  --border-color: #333;
+  --hit-color: #ff4b2b;
+  --miss-color: #7f8c8d;
+  --ship-color: #2c3e50;
+  --water-color: #3498db;
+}
+
+body {
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+#game-container {
+  display: flex;
+  gap: 50px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.board-container {
+  text-align: center;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(10, var(--cell-size));
+  grid-template-rows: repeat(10, var(--cell-size));
+  gap: 1px;
+  background-color: var(--border-color);
+  border: 2px solid var(--border-color);
+}
+
+.cell {
+  width: var(--cell-size);
+  height: var(--cell-size);
+  background-color: var(--water-color);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cell:hover {
+  background-color: #ecf0f1;
+}
+
+.cell.ship { background-color: var(--ship-color); }
+.cell.miss { background-color: var(--miss-color); }
+.cell.hit { background-color: var(--hit-color); }
+
+#controls {
+  margin-top: 30px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
