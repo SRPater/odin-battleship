@@ -15,12 +15,12 @@ export function renderBoard(player, attacker, containerId, onCellClick) {
     const shipAtCoord = board.grid[x][y];
 
     if (wasTargeted) {
-      cellDiv.classList.add(shipAtCoord ? "hit" : "miss"); 
+      cellDiv.classList.add(shipAtCoord ? "hit" : "miss");
     } else if (player.type === "human" && shipAtCoord) {
       cellDiv.classList.add("ship");
     }
 
-    if (player.type === "computer" && onCellClick && !wasTargeted) {
+    if (onCellClick && !wasTargeted) {
       cellDiv.addEventListener(
         "click",
         () => onCellClick(x, y),

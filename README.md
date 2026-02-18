@@ -1,22 +1,30 @@
-# Battleship
+# Battleship - JavaScript
 
-A JavaScript Battleship game built using **Test-Driven Development (TDD)**. This project is part of the The Odin Project curriculum.
+A modern, browser-based implementation of the classic Battleship game, built as part of the **The Odin Project** curriculum. This project focuses on **Test-Driven Development (TDD)**, **Object-Oriented Programming (OOP)**, and complex state management.
 
-## Features Implemented
-- [x] **Ship Class**: Logic for tracking hits and determining sunk status.
-- [x] **Gameboard Logic**: Handles ship placement, attack tracking (hits/misses), and "all sunk" detection.
-- [x] **Player & CPU**: Human and computer players with automated move generation for the CPU.
-- [x] **Game Controller**: Manages the game flow, turn-switching, and win-condition checks.
-- [x] **Interactive UI**: DOM-based grids for Player and CPU with logic to accurately render hits and misses.
-- [x] **Integrated Game Loop**: Sequential turn processing where the computer responds immediately to player moves.
-- [x] **Full Test Suite**: Comprehensive testing using Jest for all core logic.
+## Features
 
-## Getting started
-1. Clone the repo.
-2. Run `npm install`.
-3. Run `npm run build` to bundle the project.
-4. Open `dist/index.html` in your browser.
-5. Run `npm test` to see the core logic tests.
+* **Two-Phase Gameplay**: Transition from a manual ship placement phase to an active battle phase against a CPU.
+* **Dynamic UI**: Real-time board rendering that tracks hits, misses, and ship positions.
+* **Collision Detection**: Foolproof placement logic that prevents ships from overlapping or extending off the board boundaries.
+* **Responsive Controls**: Orientation toggle (Horizontal/Vertical) for strategic placement.
 
-## Upcoming features
-- [ ] **Interactive Ship Placements**: Allow players to place ships on the grid before starting.
+## Tech Stack
+
+* **JavaScript (ES6+)**: Module-based architecture.
+* **Webpack**: For asset bundling and development server.
+* **Jest**: Unit testing for game logic.
+* **CSS3**: Custom grid layouts and UI styling.
+
+## Getting Started
+
+1. **Fork** the repository to your own GitHub account.
+2. **Clone** your fork to your local machine.
+3. **Install dependencies**: `npm install`
+4. **Run Development Server**: `npm start`
+5. **Build for Production**: `npm run build`
+6. **Run Tests**: `npm test`
+
+## Acknowledgments
+
+* This project was completed as part of the JavaScript Course on the Full Stack JavaScript path on [The Odin Project](https://www.theodinproject.com).

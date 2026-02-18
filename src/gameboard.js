@@ -6,15 +6,23 @@ export default class Gameboard {
   }
 
   placeShip(ship, x, y, isVertical) {
+    if (!isVertical && x + ship.length > 10) return false;
+    if (isVertical && y + ship.length > 10) return false;
+
     for (let i = 0; i < ship.length; i++) {
-      if (!isVertical) {
-        this.grid[x + i][y] = ship;
-      } else {
-        this.grid[x][y + i] = ship;
-      }
+      const checkX = isVertical ? x : x + i;
+      const checkY = isVertical ? y + i : y;
+      if (this.grid[checkX][checkY]) return false;
+    }
+
+    for (let i = 0; i < ship.length; i++) {
+      const placeX = isVertical ? x : x + i;
+      const placeY = isVertical ? y + i : y;
+      this.grid[placeX][placeY] = ship;
     }
 
     this.ships.push(ship);
+    return true;
   }
 
   receiveAttack(x, y) {

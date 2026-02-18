@@ -8,25 +8,22 @@ export default class GameController {
       new Player("CPU", "computer"),
     ];
     this.activePlayer = this.players[0];
-
-    this._setupInitialShips();
   }
 
-  _setupInitialShips() {
-    const humanBoard = this.players[0].board;
+  setupCPUShips() {
     const cpuBoard = this.players[1].board;
+    const lengths = [5, 4, 3, 3, 2];
 
-    humanBoard.placeShip(new Ship(5), 1, 1, false);
-    humanBoard.placeShip(new Ship(4), 7, 2, true);
-    humanBoard.placeShip(new Ship(3), 2, 5, false);
-    humanBoard.placeShip(new Ship(3), 5, 6, true);
-    humanBoard.placeShip(new Ship(2), 0, 8, false);
-
-    cpuBoard.placeShip(new Ship(5), 0, 3, true);
-    cpuBoard.placeShip(new Ship(4), 4, 1, false);
-    cpuBoard.placeShip(new Ship(3), 8, 5, true);
-    cpuBoard.placeShip(new Ship(3), 2, 8, false);
-    cpuBoard.placeShip(new Ship(2), 6, 7, false);
+    lengths.forEach(len => {
+      let placed = false;
+      
+      while (!placed) {
+        const x = Math.floor(Math.random() * 10);
+        const y = Math.floor(Math.random() * 10);
+        const vertical = Math.random() > 0.5;
+        if (cpuBoard.placeShip(new Ship(len), x, y, vertical)) placed = true;
+      }
+    });
   }
 
   getActivePlayer() {
